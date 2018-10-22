@@ -31,4 +31,51 @@ So here's an example. We have a web browser, we make a request for a JSP page, i
 
 Diagram here
 
+## JSP HelloWorld Example using Eclipse
+Let's write step by step create JSP hello world program using Eclipse IDE.
+1. Create Dynamic Project
+2. Create helloworld.jsp File
+3. Running JSP HelloWorld Program
+4. Demo
 
+## 1. Create Dynamic Project
+Open eclipse, then select File -> New -> Dynamic Web Project.
+
+diagram here
+
+* Enter Project name - jsp-helloworld
+* Make sure that target runtime is setup for apache tomcat v8
+* Simply hit the finish button
+diagram here
+
+Here we go, the structure of the generated project looks like the following:
+
+## 2. Create helloworld.jsp File
+Let's create a new helloworld.jsp file. So in the WebContent -> right click -> serach for JSP file - name this file ad helloworld.jsp - hit the finish button.
+
+Add following code to newly created helloworld.jsp:
+```jsp
+<%@page import="java.time.LocalTime"%>
+<%@page import="java.time.LocalDate"%>
+<html>
+
+<body>
+
+	<h3>Hello World of Java!</h3>
+
+	Date and Time on Server :
+	<%=LocalDate.now()%>
+	<%=LocalTime.now()%>
+
+</body>
+
+</html>
+```
+Note that we have used Java 8 LocalDate and LocalTime classes to print current date and time on server side.
+
+## 3. Running JSP HelloWorld Program
+Right click on helloworld.jsp file and run as server will deploy jsp application on tomcat server.
+## 4. Demo
+
+
+So, we covered a very basic JSP Hello World example. We're going to dig deeper or dive deeper into JSP as we go through in the following articles.

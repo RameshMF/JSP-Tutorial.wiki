@@ -19,6 +19,8 @@ There are several attributes, which are used along with Page Directives and thes
 
 ## import 
 
+The import attribute is used to describe the fully qualified names of classes used in the JSP page. This makes it possible for the classes to be referred to by their classes names without the package prefix. This is an optional attribute.
+
 A comma-separated list of one or more package.* names and/or fully qualified class names. This list is used to create
 corresponding import statements in the generated Java servlet. The following packages are automatically included
 and need not be specified:
@@ -58,7 +60,9 @@ Here is JSP file with usage of import attribute:
 </html>
 ```
 ## session 
-This attribute has two values either true or false, indicating whether the JSP page requires an HTTP session. If the value is true, then the generated servlet will contain code that causes an HTTP session to be created (or access, if it already exists). The default value is true.
+The session attribute of the page directive indicates whether the page requires an HTTP session. Two values are possible:
+* session="true" if the page needs an HTTP session. This is the default value.
+* session="false" if no HTTP session is required. If this is specified, the session implicit variable is undefined and will cause a translation error if used.
 
 Examples of session:
 ```jsp
@@ -72,7 +76,7 @@ If this code is specified in a JSP page, it means session objects will not be av
 ## isErrorPage
 This attribute is used to specify whether the current JSP page can be used as an error page for another JSP page. If a value of isErrorPage is true it means that the page can be used for exception handling for another page. Generally, these pages have error/warning messages OR exception handling codes and being called by another JSP page when there is an exception occurred there.
 
-There is another use of isErrorPage attribute – The exception implicit object can only be available to those pages which have isErrorPage set to true. If the value is false, the page cannot use exception implicit object.
+There is another use of isErrorPage attribute – The exception implicit object can only be available to those pages which have isErrorPage set to true.If the value is false, the page cannot use exception implicit object.
 
 Default value: false
 
@@ -106,7 +110,7 @@ Example of errorPage:
 This means if any exception occurs on the JSP page where this code has been placed, the 404.jsp (this page should have isErrorPage true) page needs to be called.
 
 ## contentType
-This attribute is used to set the content type of a JSP page.
+A JSP page ordinarily generates HTML output, but other content types can also be produced. This attribute is used to set the content type of a JSP page.
 
 Default value: text/html
 
@@ -128,6 +132,8 @@ for text/xml based pages:
 ```
 
 ## isThreadSafe
+By default, servlet engines load a single instance of a servlet and use a pool of threads to service individual requests. This means two or more threads can be executing the same servlet methods simultaneously. If the servlet has instance variables, and if no provision is made to synchronize access, the threads can collide and interfere with each others’ access to the variables.
+ 
 Lets understand this with an example. Suppose you have created a JSP page and mentioned isThreadSafe as true, it means that the JSP page supports multithreading (more than one thread can execute the JSP page simultaneously). On the other hand if it is set to false then JSP engine won’t allow multithreading which means only single thread will execute the page code.
 
 A default value for isThreadSafe attribute: true.
@@ -168,7 +174,7 @@ The below code will inherit the SampleClass from a package: net.javaguides.tutor
 <%@ page extends="net.javaguides.tutorial.ParentClass"%>
 ```
 ## info
-It provides a description to a JSP page. The string specified in info will return when we will call  getServletInfo() method.
+The info attribute of the page directive lets you specify descriptive information about the JSP page. The string specified in info will return when we will call getServletInfo() method.
 
 Syntax of info:
 ```jsp
@@ -210,3 +216,19 @@ Expression will be evaluated (true is a default value so no need to specify)-
 ```jsp
 <%@ page isELIgnored="true"%>
 ```
+## Summary
+The page directive enables a page author to supply instructions to the JSP container.
+
+This article describes the operation of each attribute that can be specified:
+
+* language - The scripting language (java, by default)
+* extends - A specialized superclass for the page
+* import - The packages and classes that should be visible to the generated servlet
+* session - Whether to create an HTTP session object
+* buffer - The output buffering model
+* autoFlush - Whether to flush the buffer when full or throw an exception
+* isThreadSafe - Whether to implement SingleThreadModel
+* info - A description of the page to be displayed in a development tool
+* contentType - The character encoding used by the JSP response
+* isErrorPage - Whether to supply access to the implicit exception variable
+* errorPage - The URL of a page that handles uncaught exceptions

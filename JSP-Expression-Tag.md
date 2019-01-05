@@ -52,6 +52,48 @@ Output:
 ```
 Is 75 less than 69? false
 ```
+### Complete Example with Output
+```java
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+	pageEncoding="ISO-8859-1"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+
+	Converting a string to uppercase:
+	<%=new String("Hello World").toUpperCase()%>
+
+    <br />
+	<br />
+	Port of Server :
+	<%= request.getLocalPort() %>
+	
+	<br />
+	<br />
+	Context path :
+	<%= application.getContextPath() %>
+	
+	<br />
+	<br /> 25 multiplied by 4 equals
+	<%=25 * 4%>
+
+	<br />
+	<br /> Is 75 less than 69?
+	<%=75 < 69%>
+
+</body>
+</html>
+```
+Output:
+
+http://localhost:8080/jsp-tutorial/expressiontag.jsp
+
+diagram here
+
 ## Real time Examples
 In real time projects, we use JSP expression tag to get values from implicit objects. For example:
 ```java

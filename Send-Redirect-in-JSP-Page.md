@@ -1,8 +1,9 @@
-In this short article, how to send a temporary redirect response to the client using the specified redirect location URL and clears the buffer.
+In this short article, we will use HttpServletResponse.sendRedirect(String location) method to send a temporary redirect response to the client using the specified redirect location URL and clears the buffer.
 
-In JSP we have response implicit object that will receive the generated HTML output. response implicit object is an instance of HttpServletResponse class.
-
-HttpServletResponse.sendRedirect(String location) throws IOException - Sends a temporary redirect response to the client using the specified redirect location URL and clears the buffer.
+```jsp
+ response.sendRedirect(redirectURL);
+```
+Here response is an implicit object that will receive the generated HTML output. response implicit object is an instance of HttpServletResponse class.
 
 ## Send Redirect in JSP Page Example
 Let's create two JSP pages - page1.jsp and page2.jsp.

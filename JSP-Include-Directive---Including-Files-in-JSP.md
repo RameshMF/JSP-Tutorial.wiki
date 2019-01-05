@@ -1,15 +1,21 @@
 The JSP include directive is used to include the contents of any resource it may be JSP file, HTML file or text file. The include directive includes the original content of the included resource at page translation time (the JSP page is translated only once so it will be better to include static resource).
 
+The include directive merges the contents of another file at translation time into the .jsp file.
+
 ## An Advantage of include Directive
 Code Reusability. For example, we can create a separate header.jsp and footer.jsp pages and include in all other pages using include directive. Instead of keeping the same code in each file, just extract common code as a separate file and include in respective places.
 
 ## Syntax of Include Directive
 ```jsp
-<%@ include file="resourceName" %>
+<%@ include file="filename" %>
 ```
+where filename is an absolute or relative pathname interpreted according to the current servlet context.
+
 Example:
 ```jsp
-<%@ include file="include/header.jsp" %>
+<%@ include file="/header.html" %>
+<%@ include file="/doc/legal/disclaimer.html" %>
+<%@ include file="sortmethod" %>
 ```
 ## JSP Include Directive Example
 Let's create two JSP files named header.jsp and footer.jsp.

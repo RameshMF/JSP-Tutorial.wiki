@@ -9,6 +9,7 @@ Let's create two JSP pages - page1.jsp and page2.jsp.
 
 Now we will write a code to redirect from page1 to page2.
 ### page1.jsp
+```jsp
 <%@ page language="java" contentType="text/html; charset=ISO-8859-1"
     pageEncoding="ISO-8859-1"%>
 <!DOCTYPE html>

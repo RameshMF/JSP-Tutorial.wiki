@@ -61,3 +61,8 @@ Let's demonstrates how to useJSP declaration tag to declare fields and methods w
 Output:
 
 diagram here
+
+## JSP Declarations - Best Practice
+• Minimize the number of declarations in a JSP
+• Avoid dumping thousands of lines of code in a JSP
+• Refactor this into a separate Java class … make use of MVC

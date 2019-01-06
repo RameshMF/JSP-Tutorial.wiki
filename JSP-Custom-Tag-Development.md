@@ -43,6 +43,11 @@ In this example, we are going to create a custom tag that prints the current dat
 
 ### Steps to create a custom tag
 1. Write the Tag Handler
+2. Create the Tag Library Descriptor (TLD) File
+3. Incorporate the Tag into a JSP Page
+4. How to Use the Tag in the JSP Page
+5. Output
+
 A tag’s action is implemented in a Java class known as a tag handler. Instances of tag handlers are created and maintained by the JSP container, and predefined methods in these classes are called directly from a JSP page’s generated servlet.
 
 A tag handler class should implement Tag/IterationTag/ BodyTag interface or it can also extend TagSupport/BodyTagSupport/SimpleTagSupport class. All the classes that support custom tags are present inside javax.servlet.jsp.tagext. In the below example, we are extending the class SimpleTagSupport.
@@ -83,7 +88,7 @@ public class CustomTag extends SimpleTagSupport {
     }
 }
 ```
-## 2. Create the Tag Library Descriptor (TLD) file
+## 2. Create the Tag Library Descriptor (TLD) File
 Tag Library Descriptor (TLD) file contains information of tag and Tag Hander classes. It must be contained inside the WEB-INF directory.
 
 Here is complete source code of message.tld file:
@@ -99,7 +104,7 @@ Here is complete source code of message.tld file:
 	</tag>
 </taglib>
 ```
-## Incorporate the Tag into a JSP Page
+## 3. Incorporate the Tag into a JSP Page
 At this point, the tag is ready to be used. The following JSP page (customtag.jsp) demonstrates how this is done:
 ```jsp
 <%@ page language="java" contentType="text/html; charset=ISO-8859-1"
@@ -130,7 +135,7 @@ The rest of the Web page is traditional HTML, with the exception of the line on 
 ```
 When customtag.jsp is first invoked, the JSP container uses information from the taglib directive to locate the tag library descriptor and to identify where its tags are used on this page.
 
-## Output
+## 5. Output
 Let's deploy customtag.jsp in tomcat server and hit respective URL in the browser will display this page on screen:
 
 diagram here

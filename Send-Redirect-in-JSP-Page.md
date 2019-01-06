@@ -1,7 +1,8 @@
-In this short article, we will use HttpServletResponse.sendRedirect(String location) method to send a temporary redirect response to the client using the specified redirect location URL and clears the buffer.
+In this article, we will discuss page redirecting with JSP. Page redirection is generally used when a document moves to a new location and we need to send the client to this new location. This can be because of load balancing, or for simple randomization.
 
+The simplest way of redirecting a request to another page is by using sendRedirect() method of the response object. Following is the signature of this method −
 ```jsp
- response.sendRedirect(redirectURL);
+public void response.sendRedirect(String location) throws IOException 
 ```
 Here response is an implicit object that will receive the generated HTML output. response implicit object is an instance of HttpServletResponse class.
 

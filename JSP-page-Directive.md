@@ -2,7 +2,7 @@ The page directive is used to specify attributes for the JSP page as a whole. It
 ```jsp
 <%@ page [attribute="value" attribute="value" ...] %>
 ```
-There are several attributes, which are used along with Page Directives and these are –
+where the attributes can be any of the following:
 * import
 * contentType
 * extends
@@ -221,7 +221,7 @@ The page directive enables a page author to supply instructions to the JSP conta
 
 This article describes the operation of each attribute that can be specified:
 
-* language - The scripting language (java, by default)
+* language - The scripting language (Java, by default)
 * extends - A specialized superclass for the page
 * import - The packages and classes that should be visible to the generated servlet
 * session - Whether to create an HTTP session object

@@ -32,6 +32,8 @@ Add the latest release of below jar files to the lib folder.
 - servlet-api.2.3.jar
 - mysql-connector-java-8.0.13.jar
 ```
+In Eclipse, paste these JAR files to your project directory: WebContent/WEB-INF/lib
+
 ## 3. Project Structure
 Standard project structure for your reference -
 

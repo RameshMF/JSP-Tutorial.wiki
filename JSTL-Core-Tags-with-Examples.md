@@ -132,7 +132,7 @@ Let's create "for-each-student-test.jsp" JSP page and write a code to iterator o
 
             </html>
 ```
-Output:
+### Output
 
 diagram here
 
@@ -281,7 +281,7 @@ In this example, we will test if the student is gold member or not using <c:if> 
 </html>
 ```
 
-## Output
+### Output
 This page shows only those student who has special discount.
 
 diagram here

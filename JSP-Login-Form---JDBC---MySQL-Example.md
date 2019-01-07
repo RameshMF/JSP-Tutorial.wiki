@@ -49,6 +49,10 @@ CREATE TABLE `login` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 ```
+Here is an Insert SQL statement:
+```sql
+INSERT INTO `mysql_database`.`login` (`username`, `password`) VALUES ("Ramesh", "Ramesh");
+```
 ## 5. Create a JavaBean - LoginBean.java
 Let's create a LoginBean class which we will use in JSP action tags.
 ```java

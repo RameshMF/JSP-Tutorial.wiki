@@ -94,12 +94,14 @@ where name is the bean with the corresponding id attribute, and property is the 
 ## A complete example of useBean, setProperty and getProperty
 
 1) Let's create a bean class Student where we are having four variables firstname, lastName, emailId and password. In order to use the bean class and it’s properties in JSP we have initialized the class like this in the studentdetails.jsp page –
-``jsp
+
+```jsp
 <jsp:useBean id="student" class="net.javaguides.jsp.tutorial.Student"></jsp:useBean>
 ```
 We have used useBean action to initialize the class. Our class is in net.javaguides.jsp.tutorial package so we have given a fully qualified name net.javaguides.jsp.tutorial.Student.
 
 2) We have mapped the properties of bean class and JSP using setProperty action tag. We have given ‘*’ in the property field to map the values based on their names because we have used the same property name in bean class and index.jsp JSP page. In the name field we have given the unique identifier which we have defined in useBean tag.
+
 ```jsp
 <jsp:setProperty property="*" name="student" />
 ```

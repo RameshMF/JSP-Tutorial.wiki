@@ -48,7 +48,9 @@ JSP declarations basically allow you to declare a method in the JSP page, and th
 So it's very useful like any normal code that you create. If you need to execute some code over and over again, you simply encapsulate it in a method declaration.
 
 ### The Syntax of JSP Declaration Tag
+```jsp
 <%!  Declaration %>
+```
 ### JSP Declaration Tag Example
 In this example of JSP declaration tag, we are defining the method which returns the cube of a given number and calling this method from the JSP expression tag. But we can also use JSP scriptlet tag to call the declared method.
 

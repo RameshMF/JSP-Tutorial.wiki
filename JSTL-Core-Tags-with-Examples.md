@@ -5,18 +5,33 @@ JSTL Core tags provide support for iteration, conditional logic, catch an except
 Let's list out all the JSTL core tags with description.
 
 ## JSTL Core Tags List
-1. c:out - This tag is used to display the result of an expression, similar to the way <%=...%> tag work.
-1. c:import - This tag is used to retrieve a relative or an absolute URL and display the contents to either a String in 'var', a Reader in 'varReader' or the page.
-1. c:set - It sets the result of expression under evaluation in a 'scope' variable.
-1. c:remove - It is used for removing the specified scoped variable from a particular scope.
-1. c:catch - It is used for Catches any Throwable exceptions that occurs in the body.
-1. c:if - It is conditional tag used for testing the condition and display the body content only if the expression evaluates is true.
-1. c:choose, c:when, c:otherwise - It is the simple conditional tag that includes its body content if the evaluated condition is true.
-1. c:forEach - It is the basic iteration tag. It repeats the nested body content for fixed number of times or over collection.
-1. c:forTokens - It iterates over tokens which is separated by the supplied delimeters.
-1. c:param - It adds a parameter in a containing 'import' tag's URL.
-1. c:redirect - It redirects the browser to a new URL and supports the context-relative URLs.
-1. c:url - It creates a URL with optional query parameters.
+1	<c:out> - Like <%= ... >, but for expressions.
+
+2	<c:set > - Sets the result of an expression evaluation in a 'scope'
+
+3	<c:remove > - Removes a scoped variable (from a particular scope, if specified).
+
+4	<c:catch> - Catches any Throwable that occurs in its body and optionally exposes it.
+
+5	<c:if> - Simple conditional tag which evalutes its body if the supplied condition is true.
+
+6	<c:choose> - Simple conditional tag that establishes a context for mutually exclusive conditional operations, marked by <when> and <otherwise>.
+
+7	<c:when> - Subtag of <choose> that includes its body if its condition evalutes to 'true'.
+
+8	<c:otherwise > - Subtag of <choose> that follows the <when> tags and runs only if all of the prior conditions evaluated to 'false'.
+
+9	<c:import> - Retrieves an absolute or relative URL and exposes its contents to either the page, a String in 'var', or a Reader in 'varReader'.
+
+10	<c:forEach > - The basic iteration tag, accepting many different collection types and supporting subsetting and other functionality .
+
+11	<c:forTokens> - Iterates over tokens, separated by the supplied delimiters.
+
+12	<c:param> - Adds a parameter to a containing 'import' tag's URL.
+
+13	<c:redirect > - Redirects to a new URL.
+
+14	<c:url> - Creates a URL with optional query parameters
 
 ## How to Use JSTL Core Tags?
 To use JSTL core tags, we should include below a line of code in our JSP page:
